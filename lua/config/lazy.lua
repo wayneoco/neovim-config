@@ -37,6 +37,7 @@ require("lazy").setup({
   }, -- automatically check for plugin updates
   performance = {
     rtp = {
+      paths = vim.fn.has("win32") == 1 and { vim.fn.stdpath("data") .. "/site" } or {},
       -- disable some rtp plugins
       disabled_plugins = {
         "gzip",
